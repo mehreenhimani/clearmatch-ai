@@ -2,6 +2,8 @@
 
 Portfolio prototype: an AI agent that diagnoses blocked supplier invoices in SAP S/4HANA (failed 3-way match) and drafts the fix, with guardrails and human approval. All SAP data is simulated. Product spec: [docs/PRD.md](docs/PRD.md).
 
+**Live demo:** https://clearmatch-ai.vercel.app (rules engine; the Claude agent runs when an API key is configured)
+
 ## Run locally
 
 ```bash
